@@ -34,7 +34,6 @@ import {
 
 import {
     completeRunInMetaProgress,
-    getHubProgressionLevel,
     getUnlockedRelicIds,
     loadMetaProgress,
     openCardPack,

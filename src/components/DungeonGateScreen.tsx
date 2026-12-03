@@ -36,8 +36,10 @@ function getUnlockLabel(
     }
 
     if (dungeon.unlock.type === "dungeon-completed") {
+        const unlock = dungeon.unlock;
+
         const requiredDungeon = dungeons.find(
-            (entry) => entry.id === dungeon.unlock.dungeonId,
+            (entry) => entry.id === unlock.dungeonId,
         );
 
         return requiredDungeon

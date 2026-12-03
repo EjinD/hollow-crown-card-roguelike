@@ -5,7 +5,6 @@ import type {
 } from "../types/game";
 import {
     advanceCombat,
-    applyCardEffects,
     endPlayerTurn,
     executeEnemyIntent,
     playCard,

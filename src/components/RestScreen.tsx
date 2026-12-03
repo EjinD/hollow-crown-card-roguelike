@@ -1,6 +1,6 @@
 import { useState } from "react";
 
-import type { CardState, RunState } from "../types/game";
+import type { RunState } from "../types/game";
 import Card from "./Card";
 
 interface RestScreenProps {
